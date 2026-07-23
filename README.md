@@ -42,6 +42,11 @@
 
 ---
 
+<p align="center"> 
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhijith0209&show_border=true&background=0D1117&theme=dark" width="48%" /> </p>
+
+---
+
 ## 🤝 Connect with me
 
 <p align="center">
